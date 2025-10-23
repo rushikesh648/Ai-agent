@@ -1,0 +1,5 @@
+{
+  "name": "AI Agent Code Creator",
+  "description": "An intelligent AI agent that generates code snippets in various programming languages based on your natural language descriptions. Instantly create functions, scripts, and algorithms.",
+  "requestFramePermissions": []
+}
